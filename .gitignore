@@ -1,0 +1,8 @@
+no_run_random_leduc.ipynb
+leduc_holdem_pretrained.ipynb
+single_job.py
+p_sweep.ipynb
+rlcard
+csvs/*
+moving_averages/*
+raw_scores/*
